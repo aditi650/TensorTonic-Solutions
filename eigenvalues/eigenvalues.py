@@ -1,7 +1,7 @@
 import numpy as np
 
 def calculate_eigenvalues(matrix: list) -> np.ndarray:
-    #steps: find the eigenvalues, find the detrminant, the real values, sort the real values, return numpy arrayin asc order
+    #steps: find the eigenvalues, specify matrix shape error, sort the real values, return numpy array,in asc order
     matrix = np.array(matrix)
     eigenvalues = np.linalg.eigvals(matrix)
     if matrix.shape[0] != matrix.shape[1]:
